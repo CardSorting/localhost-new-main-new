@@ -1,0 +1,152 @@
+/* ================================================================
+   STRATEGY SECTION — pages/home/strategy.css
+   ================================================================ */
+
+/* ── Section ── */
+.strategy-section {
+  padding: 10rem 0;
+  background-color: var(--color-slate-950);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Grid ── */
+.strategy-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .strategy-grid {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+}
+
+/* ── Cards ── */
+.strategy-card {
+  position: relative;
+  border-radius: var(--radius-4xl);
+  padding: 4rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 767px) {
+  .strategy-card {
+    padding: 3rem 2rem;
+  }
+}
+
+.primary-card {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(15, 23, 42, 0.4) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow:
+    0 40px 100px -20px rgba(0, 0, 0, 0.6),
+    inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
+.secondary-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  justify-content: center;
+}
+
+.card-glow {
+  position: absolute;
+  top: -20%;
+  left: -10%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* ── Primary Card Content ── */
+.strategy-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 2rem;
+  letter-spacing: -0.04em;
+}
+
+.strategy-desc {
+  font-size: 1.125rem;
+  color: var(--color-slate-400);
+  max-width: 32rem;
+  line-height: 1.75;
+  margin-bottom: 3.5rem;
+}
+
+.strategy-actions {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+/* ── Social Proof Footer ── */
+.strategy-social-proof {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-slate-400);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 2rem;
+  margin-top: auto;
+}
+
+.proof-avatars {
+  display: flex;
+  margin-left: 0.5rem;
+}
+
+.avatar-placeholder {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-slate-800);
+  border: 2px solid var(--color-slate-950);
+  margin-left: -0.75rem;
+}
+
+.avatar-placeholder:nth-child(1) { background: linear-gradient(45deg, #059669, #10b981); z-index: 4; margin-left: 0; }
+.avatar-placeholder:nth-child(2) { background: linear-gradient(45deg, #047857, #059669); z-index: 3; }
+.avatar-placeholder:nth-child(3) { background: linear-gradient(45deg, #064e3b, #047857); z-index: 2; }
+.avatar-placeholder:nth-child(4) { background: linear-gradient(45deg, #022c22, #064e3b); z-index: 1; }
+
+/* ── Secondary Card Content ── */
+.card-icon-box {
+  width: 3.5rem;
+  height: 3.5rem;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.secondary-card-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 1.25rem;
+  color: white;
+}
+
+.secondary-card-desc {
+  font-size: 1rem;
+  color: var(--color-slate-400);
+  line-height: 1.65;
+  margin-bottom: 2.5rem;
+}

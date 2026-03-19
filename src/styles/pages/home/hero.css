@@ -1,0 +1,119 @@
+/* ================================================================
+   HERO SECTION — pages/home/hero.css
+   ================================================================ */
+
+.home-hero {
+  position: relative;
+  padding: 12rem 0 8rem;
+  overflow: hidden;
+  background-color: var(--color-slate-950);
+}
+
+/* ── Background glows ── */
+.home-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-glow {
+  position: absolute;
+  top: -10%;
+  left: -5%;
+  width: 55%;
+  height: 65%;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%);
+  filter: blur(90px);
+}
+
+.hero-glow-2 {
+  position: absolute;
+  bottom: -10%;
+  right: -5%;
+  width: 55%;
+  height: 65%;
+  background: radial-gradient(circle, rgba(6, 78, 59, 0.18) 0%, transparent 70%);
+  filter: blur(90px);
+}
+
+/* ── Content ── */
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  margin-bottom: var(--spacing-8);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.hero-desc {
+  font-size: clamp(1.125rem, 3vw, 1.25rem);
+  color: var(--color-slate-400);
+  max-width: 44rem;
+  margin: 0 auto var(--spacing-12);
+  line-height: 1.65;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-6);
+}
+
+/* ── Trust Bar ── */
+.hero-trust-bar {
+  margin-top: 6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  opacity: 0.6;
+}
+
+.trust-text {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-slate-400);
+}
+
+.trust-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  filter: grayscale(1);
+}
+
+@media (min-width: 768px) {
+  .trust-logos {
+    gap: 5rem;
+  }
+}
+
+.trust-logo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: white;
+  opacity: 0.45;
+  transition: var(--transition-smooth);
+}
+
+.trust-logo-item:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}

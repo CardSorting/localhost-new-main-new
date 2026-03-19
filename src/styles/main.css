@@ -1,0 +1,27 @@
+/* ================================================================
+   MAIN STYLES ENTRY POINT — src/styles/main.css
+   Import order matters — variables must come first.
+   ================================================================ */
+
+/* ── 1. Design Tokens ── */
+@import './global/variables.css';
+
+/* ── 2. Reset & Base ── */
+@import './global/base.css';
+
+/* ── 3. Utilities & Helpers ── */
+@import './global/utilities.css';
+
+/* ── 4. Global Components ── */
+@import './components/buttons.css';
+@import './components/sections.css';
+
+/* ── 5. Page: Home ── */
+@import './pages/home/hero.css';
+@import './pages/home/pillars.css';
+@import './pages/home/pricing.css';
+@import './pages/home/strategy.css';
+@import './pages/home/case-study.css';
+@import './pages/home/security.css';
+@import './pages/home/proof.css';
+@import './pages/home/faq.css';

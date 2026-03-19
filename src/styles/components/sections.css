@@ -1,0 +1,77 @@
+/* ================================================================
+   SECTIONS — sections.css
+   Global section patterns, heading groups, backgrounds, dividers.
+   ================================================================ */
+
+/* ── Section Base ── */
+.section-home {
+  padding: 8rem 0;
+  background-color: var(--color-slate-950);
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .section-home {
+    padding: 14rem 0;
+  }
+}
+
+/* ── Section Title Group ── */
+.section-title-group {
+  margin-bottom: var(--spacing-20);
+  max-width: 36rem;
+}
+
+.section-title {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: var(--spacing-8);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: white;
+}
+
+/* ── Background Tints ── */
+.bg-emerald-tint {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(16, 185, 129, 0.05), transparent 55%),
+    radial-gradient(circle at 90% 90%, rgba(6, 78, 59, 0.08), transparent 55%),
+    var(--color-slate-950);
+}
+
+.bg-indigo-tint {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(30, 58, 138, 0.06), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(30, 64, 175, 0.06), transparent 55%),
+    var(--color-slate-950);
+}
+
+.bg-glass-slate {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.6) 0%, rgba(2, 6, 23, 0.9) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.bg-slate-dark {
+  background-color: var(--color-slate-950);
+  border-top: 1px solid rgba(255, 255, 255, 0.025);
+}
+
+/* ── Proof Cohesive Wrapper ── */
+.proof-cohesive-wrapper {
+  position: relative;
+  background: #020617;
+  padding: 8rem 0;
+  overflow: hidden;
+}
+
+.mesh-bg-v4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--gradient-mesh);
+  opacity: 0.8;
+  pointer-events: none;
+}

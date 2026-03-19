@@ -1,0 +1,240 @@
+/* ================================================================
+   MAINTENANCE & PRICING — pages/home/pricing.css
+   ================================================================ */
+
+/* ── Section ── */
+.maintenance-section {
+  padding: 10rem 0;
+  background-color: var(--color-slate-950);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Grid ── */
+.maintenance-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .maintenance-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+
+/* ── Content ── */
+.maintenance-content {
+  position: relative;
+  z-index: var(--z-raised);
+}
+
+.maintenance-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 2rem;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.maintenance-lead {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  color: var(--color-slate-400);
+  line-height: 1.75;
+  margin-bottom: 3rem;
+  max-width: 32rem;
+}
+
+/* ── Feature List ── */
+.maintenance-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 3.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.maintenance-list-item {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.item-icon-wrapper {
+  width: 3rem;
+  height: 3rem;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary-400);
+  flex-shrink: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.item-text {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-slate-200);
+}
+
+/* ── Pricing Card ── */
+.pricing-card-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.pricing-card-premium {
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 32px;
+  padding: 3rem;
+  position: relative;
+  z-index: var(--z-raised);
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.55),
+    inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+/* ── Card Header ── */
+.pricing-card-header {
+  margin-bottom: 2.5rem;
+}
+
+.package-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-slate-400);
+  margin-bottom: 1rem;
+}
+
+/* ── Price Tag ── */
+.price-tag {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.currency {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-primary-400);
+}
+
+.amount {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: white;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.period {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-slate-500);
+}
+
+/* ── Proactive Guard ── */
+.proactive-guard {
+  background: rgba(16, 185, 129, 0.05);
+  border: 1px solid rgba(16, 185, 129, 0.12);
+  border-radius: 20px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.guard-icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-primary-400);
+  flex-shrink: 0;
+}
+
+.guard-title {
+  font-weight: 800;
+  font-size: 1rem;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.guard-desc {
+  font-size: 0.875rem;
+  color: var(--color-slate-400);
+  line-height: 1.6;
+}
+
+/* ── Skeleton Lines ── */
+.card-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeleton-line {
+  height: 0.75rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 100px;
+}
+
+.skeleton-line-accent {
+  height: 0.75rem;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 100px;
+  width: 60%;
+}
+
+/* ── Footer Glow ── */
+.card-footer-glow {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 100px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+/* ── Background Blobs ── */
+.pricing-blob-1 {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 150px;
+  height: 150px;
+  background: var(--color-primary-600);
+  opacity: 0.1;
+  filter: blur(60px);
+  border-radius: 50%;
+}
+
+.pricing-blob-2 {
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 200px;
+  height: 200px;
+  background: var(--color-primary-900);
+  opacity: 0.15;
+  filter: blur(60px);
+  border-radius: 50%;
+}
