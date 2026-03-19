@@ -1,0 +1,20 @@
+/* index.css */
+@import './styles/variables.css';
+@import './styles/base.css';
+@import './styles/utilities.css';
+
+/* Global App Overrides */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Ensure consistent background across all views */
+body {
+  background-color: var(--color-slate-950);
+}

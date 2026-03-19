@@ -1,0 +1,22 @@
+{
+  "name": "sitebroker",
+  "title": "SiteBroker — Digital Real Estate & Neighborhood Equity Brokerage",
+  "description": "We identify, acquire, and develop undervalued digital real estate for local businesses. Zero upfront development cost. 100% IP ownership. Neighborhood equity recovery specialists serving Denver, Boulder, and Golden communities.",
+  "brandVoice": "Institutional expertise meets local trust. We speak the language of asset valuation, market gaps, and neighborhood equity—not just 'web design'.",
+  "coreConcepts": [
+    "Digital Real Estate: A business's website is their most valuable piece of local digital property",
+    "Market Leakage: Revenue lost due to poor digital presence (quantified in $)",
+    "Neighborhood Equity: The collective digital value of a community's businesses",
+    "Asset Recovery: Reclaiming lost market share through strategic digital development",
+    "Zero-Cost Acquisition: We develop the asset upfront; you claim it when ready"
+  ],
+  "nomenclature": {
+    "Service": "DigitalAsset",
+    "Project": "DevelopmentCase", 
+    "Portfolio": "EquityPortfolio",
+    "Website": "DigitalProperty",
+    "Redesign": "AssetDevelopment",
+    "Client": "EquityPartner"
+  },
+  "requestFramePermissions": []
+}
